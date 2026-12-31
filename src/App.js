@@ -6,7 +6,7 @@ import Books from "./components/Books";
 import BookInfo from "./pages/BookInfo";
 import { books } from "./data";
 import Cart from "./pages/Cart";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 function App() {
   const [cart, setCart] = useState([]);
